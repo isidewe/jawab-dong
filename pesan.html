@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pesan kecil buat kamu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page page-message">
+    <article class="letter-card">
+      <a class="back-link" href="index.html">← balik sebentar</a>
+      <div class="little-flower" aria-hidden="true">🌷</div>
+      <p class="eyebrow">oke, jadi begini...</p>
+      <h1>Aku suka sama kamu.</h1>
+      <p class="message-copy">Nggak tahu harus mulai dari mana, jadi aku langsung aja. Aku senang kalau ngobrol sama kamu, dan akhir-akhir ini aku sadar kalau rasa senang itu lebih dari sekadar teman.</p>
+      <p class="message-copy">Aku nggak minta kamu harus jawab sekarang. Aku cuma pengin jujur. Apa pun jawabanmu nanti, makasih sudah mau baca sampai sini.</p>
+
+      <div class="response-area" id="response-area">
+        <p class="question">Kamu mau bilang sesuatu?</p>
+        <p class="tiny response-hint">Pilih jawaban. WhatsApp akan terbuka, lalu tekan Kirim.</p>
+        <div class="choices">
+          <button class="button button-main" type="button" data-response="same">Aku juga suka :)</button>
+          <button class="button button-quiet" type="button" data-response="think">Aku pikir-pikir dulu</button>
+          <button class="button button-quiet" type="button" data-response="thanks">Makasih udah jujur</button>
+        </div>
+      </div>
+      <p class="reply" id="reply" aria-live="polite" hidden></p>
+      <p class="tiny signoff">— dari seseorang yang sedikit malu</p>
+    </article>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
